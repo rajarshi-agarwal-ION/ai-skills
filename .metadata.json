@@ -1,6 +1,121 @@
 {
   "version": 1,
   "entries": {
+    "caveman": {
+      "source": "github.com/JuliusBrussee/caveman/plugins/caveman/skills/caveman",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:01:29.535876285+05:30",
+      "repo_url": "https://github.com/JuliusBrussee/caveman.git",
+      "subdir": "plugins/caveman/skills/caveman",
+      "version": "e74a11c",
+      "tree_hash": "36bdc0d1744381851db120ce4577699f73d10fd0",
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "file_hashes": {
+        "SKILL.md": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
+        "agents/openai.yaml": "sha256:4961a650c93d688aab1f68850149cfde235a9f25b20072fcad3ee192914808fc",
+        "assets/caveman-small.svg": "sha256:1c8f55516541b6094cb20ceabb50ff89b01d1acafaae84487e53739deebcbb1f",
+        "assets/caveman.svg": "sha256:8024fa96dce034675eb5610139e75f6d2b5db3b4cb3df3090adb8a2b2a285595"
+      }
+    },
+    "caveman-commit": {
+      "source": "github.com/JuliusBrussee/caveman/skills/caveman-commit",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:01:29.691694798+05:30",
+      "repo_url": "https://github.com/JuliusBrussee/caveman.git",
+      "subdir": "skills/caveman-commit",
+      "version": "e74a11c",
+      "tree_hash": "7b600195c1d3cdd277dc608c56384c86afb7ec11",
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "file_hashes": {
+        "README.md": "sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa",
+        "SKILL.md": "sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193"
+      }
+    },
+    "caveman-compress": {
+      "source": "github.com/JuliusBrussee/caveman/plugins/caveman/skills/caveman-compress",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:01:29.665667289+05:30",
+      "repo_url": "https://github.com/JuliusBrussee/caveman.git",
+      "subdir": "plugins/caveman/skills/caveman-compress",
+      "version": "e74a11c",
+      "tree_hash": "8f2f118c077b9602fd6d98f7bff9176c466eb436",
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "file_hashes": {
+        "SKILL.md": "sha256:86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
+        "scripts/__init__.py": "sha256:429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f",
+        "scripts/__main__.py": "sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+        "scripts/benchmark.py": "sha256:6ff5098db623154161503595e3ef513516d1d47bed7c264c7e0378581945767b",
+        "scripts/cli.py": "sha256:da00e6e790232ff470761ab88749f42f753b42630c9b46360e3c56166c5355e9",
+        "scripts/compress.py": "sha256:f7d44311d34171bdeb9b1b8ea12d979e686d48991c9b96b77bdd5c391f87b72f",
+        "scripts/detect.py": "sha256:d49428a027db471e3ab2bb667864f457fbf40b4344ff97a6f812ec9be304c07c",
+        "scripts/validate.py": "sha256:125ed49ea634fe5f1865bc56263910fe37288f839f931e985ed40b4a868d35fd"
+      }
+    },
+    "caveman-stats": {
+      "source": "github.com/JuliusBrussee/caveman/plugins/caveman/skills/caveman-stats",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:01:29.673675805+05:30",
+      "repo_url": "https://github.com/JuliusBrussee/caveman.git",
+      "subdir": "plugins/caveman/skills/caveman-stats",
+      "version": "e74a11c",
+      "tree_hash": "22e80497b29355f07f4943bc0a40bc626b4a8463",
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "file_hashes": {
+        "SKILL.md": "sha256:da58b00fac1edbaa4b8ded4b7e8597d681b6a8d5bc31d302c8a3ff101f5b1b18"
+      }
+    },
+    "ponytail": {
+      "source": "github.com/DietrichGebert/ponytail/.openclaw/skills/ponytail",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:02:02.127330094+05:30",
+      "repo_url": "https://github.com/DietrichGebert/ponytail.git",
+      "subdir": ".openclaw/skills/ponytail",
+      "version": "ebd8654",
+      "tree_hash": "ca648cc21c16aeeea58035ddc1455f5bd63de5b5",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "file_hashes": {
+        "SKILL.md": "sha256:3868c7aa7cc721b7391a6a136ce609bc1e08a2b29d393fe2e637297d8d45f379"
+      }
+    },
+    "ponytail-audit": {
+      "source": "github.com/DietrichGebert/ponytail/.openclaw/skills/ponytail-audit",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:02:02.145064047+05:30",
+      "repo_url": "https://github.com/DietrichGebert/ponytail.git",
+      "subdir": ".openclaw/skills/ponytail-audit",
+      "version": "ebd8654",
+      "tree_hash": "68d199c84ac60ce64ed0cde909c84d4b13604901",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "file_hashes": {
+        "SKILL.md": "sha256:3dc1c18ec325632db297f2c34d03e6f4b3fe5f50a8eaee727f02d223b1ee3d4b"
+      }
+    },
+    "ponytail-debt": {
+      "source": "github.com/DietrichGebert/ponytail/.openclaw/skills/ponytail-debt",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:02:02.151348494+05:30",
+      "repo_url": "https://github.com/DietrichGebert/ponytail.git",
+      "subdir": ".openclaw/skills/ponytail-debt",
+      "version": "ebd8654",
+      "tree_hash": "354132aa2d6e90ef3f841d6cd4b386488997badc",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "file_hashes": {
+        "SKILL.md": "sha256:d55354743bf344611907bbcda8da105abe4d3eec4696b80099eb9b6c02029c40"
+      }
+    },
+    "ponytail-gain": {
+      "source": "github.com/DietrichGebert/ponytail/.openclaw/skills/ponytail-gain",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:02:02.157543049+05:30",
+      "repo_url": "https://github.com/DietrichGebert/ponytail.git",
+      "subdir": ".openclaw/skills/ponytail-gain",
+      "version": "ebd8654",
+      "tree_hash": "fbdb461934034789ff59192e16cc7968a21c6020",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "file_hashes": {
+        "SKILL.md": "sha256:40efb084e29bfaaa85a0807ec3a88d5c85897a7bf751985496295e541dea937b"
+      }
+    },
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
@@ -30,6 +145,19 @@
         "references/targets.md": "sha256:f0b2db33056ee697402b3fbcc172379ab25490751237d0159168a56d6778613f",
         "references/trash.md": "sha256:2c708df8e50b415b51713bddfbdb8ea95620e35ed49110946fcfcd0047c66945",
         "scripts/run.sh": "sha256:e434ebdb7d3ae0b37c00ddc36687bc975da9e766b8cb863f9aed9a624ebbdfa9"
+      }
+    },
+    "ultracave": {
+      "source": "github.com/JuliusBrussee/caveman/plugins/caveman/skills/ultracave",
+      "type": "github-subdir",
+      "installed_at": "2026-11-26T21:01:29.681073483+05:30",
+      "repo_url": "https://github.com/JuliusBrussee/caveman.git",
+      "subdir": "plugins/caveman/skills/ultracave",
+      "version": "e74a11c",
+      "tree_hash": "c69fa2ad835fef1ac3016a7f8de9cc7171cd2f60",
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "file_hashes": {
+        "SKILL.md": "sha256:a8da5b0b3501b853e1b98f2ae09fe8dc9c0edf481b1d3fa9529f8557011c1ef8"
       }
     }
   }
